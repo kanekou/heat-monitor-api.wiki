@@ -64,3 +64,10 @@ production:
 `git push heroku master`
 7. heroku環境でmigrate
 `heroku run rails db:migrate`
+
+## 参考サイト
+- https://qiita.com/fujiwarawataru/items/5490b550441c0e79f5de
+- https://qiita.com/kazukimatsumoto/items/a0daa7281a3948701c39
+- https://qiita.com/chihiro/items/5c3ff400f6cb99deb945
+- https://qiita.com/k-penguin-sato/items/adba7a1a1ecc3582a9c9
+- https://teratail.com/questions/17323
