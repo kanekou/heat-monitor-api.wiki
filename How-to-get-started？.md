@@ -1,11 +1,11 @@
 # rails api 構築
 1. プロジェクト作成
-```
+```zsh
 $ rails new rails_api --api --skip-bundle
 $ bundle install
 ```
 2. create db
-```
+```zsh
 $ rails generate scaffold User name:string
 $ rails db:create
 $ rails db:migrate
@@ -20,7 +20,7 @@ Rails.application.routes.draw do
   end
 end
 ```
-4. access! `localhost:3000/api/users`
+4. access `localhost:3000/api/users` !
 
 ## post
 ```zsh
