@@ -58,7 +58,8 @@ production:
   encoding: unicode
   pool: 5
 ```
-5. `git add -A & git commit -m "first commit"`
+5. コミット
+`git add -A & git commit -m "first commit"`
 6. herokuにpush
 `git push heroku master`
 7. heroku環境でmigrate
