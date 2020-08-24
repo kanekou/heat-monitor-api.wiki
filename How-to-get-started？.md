@@ -34,8 +34,8 @@ end
 
 # heroku deploy
 1. ` heroku create heat-monitor`
-2. sqliteをdevelopoment, testに移動し，productionにpgを追加．
-herokuはpostgresqlを使うので， production環境ではpostgresqlに変更する．
+2. `sqlite3`を`development`, `test`に移動し，`production`に`pg`を追加．
+herokuは`postgresql`を使うので， production環境では`postgresql`に変更する．
 ```ruby
 group :production do
   gem 'pg'
