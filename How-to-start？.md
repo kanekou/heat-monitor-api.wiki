@@ -64,7 +64,7 @@ production:
 7. heroku環境でmigrate
 `heroku run rails db:migrate`
 
-##post
+## post
 ```ruby
 % curl -X POST -H "Content-Type: application/json" -d '{"name": "hoge"}' http://heat-monitor.herokuapp.com/api/users
 {"id":1,"name":"hoge","created_at":"2020-08-24T10:44:59.232Z","updated_at":"2020-08-24T10:44:59.232Z"}%
